@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">寄景</string>
+    <string name="no_chooser">未找到可用的文件选择器。</string>
+    <string name="no_browser">未找到能打开此链接的浏览器。</string>
+    <string name="retry">重新打开</string>
+    <string name="incompatible">画页没有打开。请确认已启用并更新系统 WebView，或在浏览器中打开网页版。</string>
+    <string name="recover">画页暂时关闭。重新打开后，请从信匣查看已保存的画笺。</string>
+    <string name="bad_import">请选择可读取的 JSON 备份，文件上限为 32 MiB。</string>
+    <string name="restored">文件已保存。</string>
+    <string name="interrupted">保存中断，请重新导出。</string>
+</resources>

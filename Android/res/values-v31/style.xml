@@ -1,0 +1,6 @@
+<resources>
+    <style name="Fieldpost" parent="Frame">
+        <item name="android:windowSplashScreenBackground">@color/paper</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/fieldpost</item>
+    </style>
+</resources>

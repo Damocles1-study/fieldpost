@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.borrowedlight.fieldpost.preview"
+    android:versionCode="2" android:versionName="1.0.1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <supports-screens android:smallScreens="true" android:normalScreens="true"
+        android:largeScreens="true" android:xlargeScreens="true" android:anyDensity="true" android:resizeable="true"/>
+    <application android:label="@string/app_name" android:theme="@style/Fieldpost"
+        android:icon="@mipmap/fieldpost" android:roundIcon="@mipmap/fieldpost"
+        android:hardwareAccelerated="true" android:allowBackup="false"
+        android:fullBackupContent="false" android:dataExtractionRules="@xml/transfer"
+        android:usesCleartextTraffic="false" android:resizeableActivity="true"
+        android:enableOnBackInvokedCallback="true" android:supportsRtl="false">
+        <activity android:name=".Desk" android:exported="true"
+            android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

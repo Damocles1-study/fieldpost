@@ -1,0 +1,95 @@
+/* The native frame paints the system bars. The editor occupies the safe area. */
+:root {
+  --song:"FP Book","Noto Serif CJK SC","Noto Serif SC",serif;
+  --kai:"FP Brush",var(--song);
+  --roman:"Newsreader",Georgia,serif;
+  --system:"Roboto","HarmonyOS Sans","Noto Sans CJK SC",sans-serif;
+}
+@supports not (color:color-mix(in srgb,#000,#fff)){
+  .mat-tools .choice[aria-pressed=true]{background:var(--wash)}
+  .lever i,.tuning input[type=range]::-webkit-slider-runnable-track{background:var(--hair)}
+  .lever input:checked+i{background:var(--button)}
+  .thin .inscription .keep{background:var(--paper)}
+}
+@supports not (translate:17px){
+  .lever input:checked+i::after{transform:translateX(17px)}
+}
+@media(pointer:coarse){
+  .top-actions .tool,.back,.tabs button,.actions .tool,.feature .language,.mat-tools .choice,.stationery .choice,.write-words{
+    min-height:44px
+  }
+  .sheet-top .tool {width:48px;height:48px}
+  .stationery input,.stationery textarea{scroll-margin-block:12px}
+  .stationery .note-field textarea{resize:none}
+}
+@media(max-height:404px) and (min-width:720px) {
+  .mat-tools,.frame-tools {min-height:40px}
+  .mat{gap:3px;padding-block:2px}
+  .stationery .name-line {min-height:42px}
+  .note-field textarea{min-height:86px}
+}
+/* Legacy tablet engines that predate Chromium's aspect-ratio and flex gaps. */
+@supports not (aspect-ratio:1){
+  .envelope::before{content:"";width:100%;display:block}
+  .painting[style*="--image-h"]::before{content:"";display:block;width:100%;padding-top:var(--image-h)}
+  .chart.painting{width:calc(64px * var(--image-w))}
+  .envelope::before{padding-top:94.213%}
+  .sheet-pair{display:block;padding-top:76.8%;height:0}
+  .sheet-pair canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+  .portrait .sheet-pair canvas{width:54.486%;height:auto}
+  .sheet-pair .verso{transform:translate(-50%,-50%) rotate(-4deg)}
+  .ink-sample::before{height:clamp(28px,2.42vw,36px)}
+  [tabindex="-1"]:focus{outline:none}
+  @media(max-width:719px),(max-aspect-ratio:9/10) and (max-width:1049px){
+    .ink-sample::before{height:clamp(29px,7.66vw,37px)}
+  }
+}
+.old-space .sheet-actions>*+*{margin-left:22px}
+.old-space .name-line input,.old-space .stationery .take-stamp>span{margin-left:14px}
+.old-space .stored .symbol,.old-space .choice .symbol:not(:last-child){margin-right:7px}
+.old-space .brand>*+*{margin-left:7px}
+.old-space .brand em{margin-left:5px}
+.old-space .top-actions>*+*,.old-space .feature .actions>*+*,.old-space .number>*+*{margin-left:10px}
+.old-space .tabs>*+*,.old-space .calls>:nth-child(2),.old-space .recipient .row>*+*,
+.old-space .cut-ctas>*+*,.old-space .study-cta>*+*{margin-left:clamp(15px,2.5vw,38px)}
+.old-space .grouping>*+*,.old-space .groups>*+*{margin-left:clamp(14px,2.2vw,34px)}
+.old-space .signature>*+*,.old-space .wall-tools>*+*,.old-space .choices>*+*{margin-left:9px}
+.old-space .choices>.choice+.choice{margin-left:2px}
+.old-space .primary>.symbol,.old-space .text-button>.symbol,.old-space .back>.symbol,
+.old-space .menu-row>.symbol:first-child,.old-space .seek>.symbol:first-child{margin-right:.47em}
+.old-space .hanging-row>*+*{margin-left:var(--pitch)}
+.old-space .plaque>*+*{margin-top:4px}
+.old-space .specimen>*+*,.old-space .pair-link>*+*,.old-space .filed>*+*{margin-top:10px}
+.old-space .enclosure .recipient{margin-left:7vw}
+.old-space .empty-state>*+*{margin-top:18px}
+.old-space .folio-title>*+*,.old-space .set-note>*+*,.old-space .section-title>*+*{margin-left:10px}
+.old-space .notice>*+*,.old-space .option-line>*+*{margin-left:8px}
+@media(max-width:719px),(max-aspect-ratio:9/10) and (max-width:1049px){
+  .old-space .top-actions>*+*,.old-space .feature .actions>*+*{margin-left:4px}
+  .old-space .tabs>*+*{margin-left:0}
+  .old-space .tabs .symbol{margin-bottom:4px}
+  .old-space .number>*+*{margin-left:8px}
+  .old-space .signature>*+*{margin:3px 0 0}
+  .old-space .calls>:nth-child(2){margin-left:clamp(13px,5.4vw,42px)}
+  .old-space .enclosure .recipient{margin:5vh 0 0}
+}
+@media(max-width:440px){
+  .old-space .calls>:nth-child(2){margin-left:12px}
+  .old-space .groups>*+*{margin-left:11px}
+  .old-space .number>*+*{margin-left:6px}
+}
+/* Keep the crop surface in its own paint layer. Some tablet renderers re-use
+   the first few scan lines of its scroller when the selection is changed. */
+.screen-cut .feature{position:relative;isolation:isolate;background:var(--paper);transform:translateZ(0)}
+.screen-cut>main{contain:paint}
+.old-space .cut-shelf>*+*{margin-top:clamp(19px,4.55dvh,58px)}
+.old-space .rail .reveal-labels>*+*{margin-top:12px}
+.old-space .rail .frame-label .thumb{margin-right:clamp(12px,1.6vw,26px)}
+.old-space .links a{margin-right:14px}
+.old-space .work-line>*+*{margin-left:10px}
+@media(max-width:980px),(max-height:625px){
+  .old-space .cut-shelf>*+*{margin-top:clamp(13px,3.15dvh,31px)}
+}
+@media(max-width:719px),(max-aspect-ratio:9/10) and (max-width:1049px){
+  .old-space .cut-shelf>*+*{margin-top:0}
+}

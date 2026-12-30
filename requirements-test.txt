@@ -1,0 +1,6 @@
+# Optional tests and catalogue editing. No third-party packages needed to run the app.
+Pillow==11.3.0
+playwright==1.60.0
+PyMuPDF==1.26.5
+fonttools==4.60.2
+brotli==1.2.1

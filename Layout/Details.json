@@ -1,0 +1,1682 @@
+{
+  "436535": {
+    "alt": [
+      "一高一矮两棵深绿的柏树立在右边，树尖探进翻卷的蓝白云层。远山也是蓝的。脚下金黄的麦穗朝一边倒，田边闪着几点红。",
+      "Two dark cypresses rise on the right, the taller one piercing swirls of blue and white cloud. Below the blue hills, golden wheat leans to one side. Red flowers dot the field’s edge."
+    ],
+    "details": [
+      {
+        "x": 0.805,
+        "y": 0.247,
+        "side": 0.394,
+        "label": [
+          "柏梢",
+          "Cypress tip"
+        ]
+      },
+      {
+        "x": 0.68,
+        "y": 0.833,
+        "side": 0.242,
+        "label": [
+          "田边红花",
+          "Red wildflowers"
+        ]
+      },
+      {
+        "x": 0.208,
+        "y": 0.244,
+        "side": 0.368,
+        "label": [
+          "厚云",
+          "Cloud bank"
+        ]
+      }
+    ]
+  },
+  "ng61379": {
+    "alt": [
+      "从开着黄花的草坡下望上去，白裙女子回头看向这边。绿伞斜撑在蓝天里，裙摆扬起，一道长影沿草坡伸向我们。左后方露出个戴草帽的孩子。",
+      "High on a grassy bank, a woman turns towards us beneath a green parasol. Her white skirt billows above yellow flowers. Her shadow stretches downhill. Farther back on the left, a child peers over the grass."
+    ],
+    "details": [
+      {
+        "x": 0.492,
+        "y": 0.254,
+        "side": 0.62,
+        "label": [
+          "绿伞",
+          "Green parasol"
+        ]
+      },
+      {
+        "x": 0.247,
+        "y": 0.598,
+        "side": 0.222,
+        "label": [
+          "红帽带",
+          "Red hatband"
+        ]
+      },
+      {
+        "x": 0.664,
+        "y": 0.729,
+        "side": 0.357,
+        "label": [
+          "裙边黄花",
+          "Flowers at the hem"
+        ]
+      }
+    ]
+  },
+  "ng74796": {
+    "alt": [
+      "青绿色的桥栏从左到右拱起一道弧。桥下满池深绿的树影，一层层浮着粉白、淡黄的睡莲，水面近处还映着一道弯弯的桥影。",
+      "A blue-green footbridge arches across the pond. Pink, white and pale yellow water lilies float in bands among deep green reflections. Near the bottom, the curve of the bridge appears again in the water."
+    ],
+    "details": [
+      {
+        "x": 0.668,
+        "y": 0.813,
+        "side": 0.161,
+        "label": [
+          "黄睡莲",
+          "Yellow water lily"
+        ]
+      },
+      {
+        "x": 0.265,
+        "y": 0.335,
+        "side": 0.619,
+        "label": [
+          "青桥栏",
+          "Blue-green railing"
+        ]
+      },
+      {
+        "x": 0.659,
+        "y": 0.675,
+        "side": 0.177,
+        "label": [
+          "白睡莲",
+          "White water lily"
+        ]
+      }
+    ]
+  },
+  "39664": {
+    "alt": [
+      "六扇金底屏风上，灰褐色的木板桥从左下折向右上。深蓝的鸢尾沿桥成片开放，长长的绿叶交叉，叶缝里露出一道道金光。",
+      "Across six gold panels, a wooden walkway zigzags up from the lower left. Deep blue irises crowd its edges. Slivers of gold show between the long, crossing blades of green."
+    ],
+    "details": [
+      {
+        "x": 0.254,
+        "y": 0.566,
+        "side": 0.31,
+        "label": [
+          "斜桥",
+          "Diagonal bridge"
+        ]
+      },
+      {
+        "x": 0.749,
+        "y": 0.259,
+        "side": 0.298,
+        "label": [
+          "剑叶蓝花",
+          "Blue irises"
+        ]
+      },
+      {
+        "x": 0.584,
+        "y": 0.292,
+        "side": 0.308,
+        "label": [
+          "桥弯",
+          "Bend in the bridge"
+        ]
+      }
+    ]
+  },
+  "49173-spread": {
+    "alt": [
+      "摊开的册页，左边写满几行浓墨大字，右边几乎空白。一个人弓身坐在细长的小船上，远山浮在纸的上端，越往右越淡。",
+      "Bold columns of calligraphy fill the left page. On the right, a figure hunches in a narrow boat surrounded by bare paper. Along the top, the hills fade from black to pale grey."
+    ],
+    "details": [
+      {
+        "x": 0.762,
+        "y": 0.207,
+        "side": 0.133,
+        "label": [
+          "远山",
+          "Distant peaks"
+        ]
+      },
+      {
+        "x": 0.726,
+        "y": 0.483,
+        "side": 0.313,
+        "label": [
+          "孤舟",
+          "Lone boat"
+        ]
+      },
+      {
+        "x": 0.855,
+        "y": 0.205,
+        "side": 0.126,
+        "label": [
+          "双印",
+          "Paired seals"
+        ]
+      }
+    ]
+  },
+  "286418": {
+    "alt": [
+      "灰褐色的照片里，戴帽子的人背对我们坐在船上，一捆草从右舷垂到水面。两支桨平伸出去，桨尖和倒影在亮水上合成两个尖角。",
+      "In a sepia photograph, a rower in a dark hat faces away. A load of reeds spills over the right side. On the pale water, each outstretched oar meets its reflection at a sharp angle."
+    ],
+    "details": [
+      {
+        "x": 0.566,
+        "y": 0.398,
+        "side": 0.623,
+        "label": [
+          "划船人",
+          "Rower"
+        ]
+      },
+      {
+        "x": 0.843,
+        "y": 0.551,
+        "side": 0.458,
+        "label": [
+          "桨影",
+          "Reflected oar"
+        ]
+      },
+      {
+        "x": 0.696,
+        "y": 0.486,
+        "side": 0.296,
+        "label": [
+          "舷边草",
+          "Overhanging reeds"
+        ]
+      }
+    ]
+  },
+  "cm135382": {
+    "alt": [
+      "隔着昏暗屋里的玻璃门，一位裹红头巾的女子从雪地里朝内看。薄白帘分向两边。黑门框把那片红遮去一角，露出她的脸和抬起的手。",
+      "From a dim room we see a woman outside in the snow, looking in. Between two sheer curtains, a dark door frame cuts across her red kerchief, leaving her face and raised hand in view."
+    ],
+    "details": [
+      {
+        "x": 0.579,
+        "y": 0.373,
+        "side": 0.363,
+        "label": [
+          "红头巾",
+          "Red kerchief"
+        ]
+      },
+      {
+        "x": 0.283,
+        "y": 0.453,
+        "side": 0.296,
+        "label": [
+          "帘外雪枝",
+          "Curtain and snow"
+        ]
+      },
+      {
+        "x": 0.512,
+        "y": 0.546,
+        "side": 0.131,
+        "label": [
+          "金色门扣",
+          "Gold latch"
+        ]
+      }
+    ]
+  },
+  "ng52178": {
+    "alt": [
+      "金黄的田里，一个蓝衣人背向我们，裤脚没入庄稼。远处橙红屋顶下是黄墙，浅蓝的石墙拐向右边的大门。墙脚开着一丛丛红花。",
+      "A figure in blue faces away in a golden field. Beyond, a pale blue wall runs from yellow buildings with orange roofs to a gate on the right. Red flowers grow along the wall."
+    ],
+    "details": [
+      {
+        "x": 0.146,
+        "y": 0.622,
+        "side": 0.277,
+        "label": [
+          "蓝衣人",
+          "Figure in blue"
+        ]
+      },
+      {
+        "x": 0.195,
+        "y": 0.296,
+        "side": 0.375,
+        "label": [
+          "橙红屋顶",
+          "Orange roofs"
+        ]
+      },
+      {
+        "x": 0.557,
+        "y": 0.632,
+        "side": 0.316,
+        "label": [
+          "墙边红花",
+          "Flowers by the wall"
+        ]
+      }
+    ]
+  },
+  "ng61377": {
+    "alt": [
+      "蓝绿色的雾把天空和河面连成一片。桥拱在画面中间隐约露出来，两根高烟囱一粗一细，桥面上一溜细小的光点里有一点亮红。",
+      "Blue-green haze draws sky and river together. Bridge arches emerge faintly across the middle. Two tall smokestacks, one slender and one broad, rise above a line of tiny lights, one bright red."
+    ],
+    "details": [
+      {
+        "x": 0.344,
+        "y": 0.557,
+        "side": 0.547,
+        "label": [
+          "雾里的桥",
+          "Bridge in mist"
+        ]
+      },
+      {
+        "x": 0.283,
+        "y": 0.442,
+        "side": 0.121,
+        "label": [
+          "一点红",
+          "Glint of red"
+        ]
+      },
+      {
+        "x": 0.525,
+        "y": 0.235,
+        "side": 0.41,
+        "label": [
+          "两根烟囱",
+          "Two smokestacks"
+        ]
+      }
+    ]
+  },
+  "ng46658": {
+    "alt": [
+      "灰粉色的天空下，深色拱桥横穿画面，桥上几抹红，桥洞里一条蓝色小船。右边一团粉灰的烟斜过桥身，一直垂到水面。",
+      "A dark bridge spans the river under a pinkish grey sky. Dashes of red mark the roadway. A blue boat shows through one arch. On the right, smoke drifts across the bridge and down to the water."
+    ],
+    "details": [
+      {
+        "x": 0.387,
+        "y": 0.643,
+        "side": 0.373,
+        "label": [
+          "桥洞小船",
+          "Boat under the arch"
+        ]
+      },
+      {
+        "x": 0.197,
+        "y": 0.534,
+        "side": 0.252,
+        "label": [
+          "桥上红影",
+          "Red on the bridge"
+        ]
+      },
+      {
+        "x": 0.575,
+        "y": 0.255,
+        "side": 0.458,
+        "label": [
+          "烟囱",
+          "Smokestacks"
+        ]
+      }
+    ]
+  },
+  "436528": {
+    "alt": [
+      "浅绿桌上一把白壶，蓝色鸢尾从壶口向两边铺开，几乎碰到画边。一枝高高挑起，几朵沉到壶身前。白底上也看得出厚厚的笔道。",
+      "Blue irises spill from a white jug on a pale green table. One stem rises above the rest. Several blooms droop over the jug. Thick brushstrokes stand out even against the white background."
+    ],
+    "details": [
+      {
+        "x": 0.336,
+        "y": 0.149,
+        "side": 0.238,
+        "label": [
+          "高枝蓝花",
+          "Topmost iris"
+        ]
+      },
+      {
+        "x": 0.482,
+        "y": 0.773,
+        "side": 0.449,
+        "label": [
+          "白壶",
+          "White jug"
+        ]
+      },
+      {
+        "x": 0.861,
+        "y": 0.329,
+        "side": 0.3,
+        "label": [
+          "叶间花苞",
+          "Buds among leaves"
+        ]
+      }
+    ]
+  },
+  "291506": {
+    "alt": [
+      "深蓝书页上，一枝海藻留下细白的影子。粗茎在右下，越往左、往上分得越细，末梢有的搭成网眼。页底贴着一条浅蓝的手写题签。",
+      "A white seaweed silhouette spreads across a deep blue page. The thick stem at lower right divides into fine, overlapping strands that fan upwards and left. A handwritten label sits near the bottom."
+    ],
+    "details": [
+      {
+        "x": 0.518,
+        "y": 0.267,
+        "side": 0.457,
+        "label": [
+          "细枝尖",
+          "Rising fronds"
+        ]
+      },
+      {
+        "x": 0.286,
+        "y": 0.561,
+        "side": 0.174,
+        "label": [
+          "白线交叠",
+          "Overlapping strands"
+        ]
+      },
+      {
+        "x": 0.715,
+        "y": 0.511,
+        "side": 0.382,
+        "label": [
+          "主枝",
+          "Main stem"
+        ]
+      }
+    ]
+  },
+  "40508": {
+    "alt": [
+      "淡黄的长卷上，右边两棵松树从石间伸起，细枝探向水面。大片空白里，一个人俯身坐在细得只剩两笔的小船上。两端都有墨字和红印。",
+      "Two pines on the right reach out over a vast stretch of bare paper. A figure hunches in a boat drawn with two fine lines. Black writing and red seals flank the scene."
+    ],
+    "details": [
+      {
+        "x": 0.728,
+        "y": 0.307,
+        "side": 0.434,
+        "label": [
+          "横斜松枝",
+          "Pine boughs"
+        ]
+      },
+      {
+        "x": 0.291,
+        "y": 0.526,
+        "side": 0.137,
+        "label": [
+          "一人一舟",
+          "One in a boat"
+        ]
+      },
+      {
+        "x": 0.891,
+        "y": 0.289,
+        "side": 0.294,
+        "label": [
+          "墨字朱印",
+          "Ink and vermilion"
+        ]
+      }
+    ]
+  },
+  "ng66425": {
+    "alt": [
+      "左下崖边有两个人，一坐一立，站着的那位帽上飞起一抹红。右边的绿坡斜斜滑向海面。浅蓝水上散着小帆，越远越淡。",
+      "Two figures, one seated and one standing, overlook the sea at lower left. A flash of red lifts from a hat. Beyond the green slope on the right, little sails fade into the pale blue distance."
+    ],
+    "details": [
+      {
+        "x": 0.262,
+        "y": 0.719,
+        "side": 0.452,
+        "label": [
+          "崖上两人",
+          "Two on the cliff"
+        ]
+      },
+      {
+        "x": 0.744,
+        "y": 0.593,
+        "side": 0.437,
+        "label": [
+          "坡外帆影",
+          "Sails beyond the slope"
+        ]
+      },
+      {
+        "x": 0.374,
+        "y": 0.395,
+        "side": 0.164,
+        "label": [
+          "海上烟缕",
+          "Trail of smoke"
+        ]
+      }
+    ]
+  },
+  "ng52189": {
+    "alt": [
+      "一条洒着阳光的小路往上爬，尽头是屋顶和蓝天。浅蓝衣服的孩子站在路中，身后的台阶上还有两个人。两旁向日葵长得比人还高。",
+      "A sunlit path climbs between towering sunflowers towards rooftops and blue sky. A child in pale blue stands on the path. Two more figures appear higher up on the steps."
+    ],
+    "details": [
+      {
+        "x": 0.599,
+        "y": 0.65,
+        "side": 0.322,
+        "label": [
+          "路上的孩子",
+          "Child on the path"
+        ]
+      },
+      {
+        "x": 0.383,
+        "y": 0.231,
+        "side": 0.26,
+        "label": [
+          "向日葵",
+          "Sunflowers"
+        ]
+      },
+      {
+        "x": 0.276,
+        "y": 0.744,
+        "side": 0.229,
+        "label": [
+          "路边花盆",
+          "Garden pot"
+        ]
+      }
+    ]
+  },
+  "436524": {
+    "alt": [
+      "蓝底上横躺着两朵向日葵，几乎占满画面。左边一朵朝上，褐色的花心布满短短的交叉笔痕。右边露出金黄的花背，粗梗一直伸出画外。",
+      "Two sunflowers lie against a blue ground. Short, crossing strokes cover the brown centre of the upturned bloom on the left. The other shows its golden underside, its thick stem running off the edge."
+    ],
+    "details": [
+      {
+        "x": 0.303,
+        "y": 0.316,
+        "side": 0.56,
+        "label": [
+          "蓝底黄瓣",
+          "Gold against blue"
+        ]
+      },
+      {
+        "x": 0.771,
+        "y": 0.472,
+        "side": 0.59,
+        "label": [
+          "花盘背面",
+          "Back of the sunflower"
+        ]
+      },
+      {
+        "x": 0.416,
+        "y": 0.531,
+        "side": 0.525,
+        "label": [
+          "花盘正面",
+          "Seed head"
+        ]
+      }
+    ]
+  },
+  "45434": {
+    "alt": [
+      "深蓝的巨浪从左边卷起，白色浪尖分成一把把小钩。三条窄长的船夹在浪里，船上的人齐齐伏低。远处富士山的雪顶比眼前一朵浪还小。",
+      "A deep blue wave curls in from the left, its white crest breaking into tiny hooks. People crouch low in three long boats. In the distance, snowcapped Mount Fuji looks smaller than the nearest swell."
+    ],
+    "details": [
+      {
+        "x": 0.396,
+        "y": 0.311,
+        "side": 0.604,
+        "label": [
+          "浪尖",
+          "Crest of the wave"
+        ]
+      },
+      {
+        "x": 0.627,
+        "y": 0.695,
+        "side": 0.266,
+        "label": [
+          "舟后富士",
+          "Fuji beyond the bow"
+        ]
+      },
+      {
+        "x": 0.76,
+        "y": 0.865,
+        "side": 0.219,
+        "label": [
+          "伏身船上",
+          "Crew crouching low"
+        ]
+      }
+    ]
+  },
+  "55433": {
+    "alt": [
+      "密密的斜雨线穿过青绿的河面。木桥从左下斜跨到右边，桥上行人弓着背，两把黑伞叠在一起。桥外一个人撑着细长的筏子。",
+      "Fine slanting rain streaks the blue-green river. A wooden bridge rises from the lower left. People hurry across, bent low, two black umbrellas overlapping. Beyond the bridge, a lone figure poles a long, narrow raft."
+    ],
+    "details": [
+      {
+        "x": 0.268,
+        "y": 0.674,
+        "side": 0.204,
+        "label": [
+          "黑伞",
+          "Black umbrellas"
+        ]
+      },
+      {
+        "x": 0.216,
+        "y": 0.513,
+        "side": 0.211,
+        "label": [
+          "撑筏人",
+          "Poling a raft"
+        ]
+      },
+      {
+        "x": 0.581,
+        "y": 0.594,
+        "side": 0.171,
+        "label": [
+          "伞下两人",
+          "Sharing an umbrella"
+        ]
+      }
+    ]
+  },
+  "ng46524": {
+    "alt": [
+      "近看教堂正面，石墙一直伸出画外。蓝紫色的阴影罩住下方三座门，门上方的尖拱里积着一片浓蓝。左边塔身只亮起几笔浅粉。",
+      "The cathedral front fills the frame and extends beyond it. Violet shadows veil three doorways. Deep blue pools inside the pointed arch above them. A few pale pink strokes catch the left tower."
+    ],
+    "details": [
+      {
+        "x": 0.582,
+        "y": 0.402,
+        "side": 0.497,
+        "label": [
+          "深蓝拱影",
+          "Blue in the arch"
+        ]
+      },
+      {
+        "x": 0.582,
+        "y": 0.169,
+        "side": 0.509,
+        "label": [
+          "尖顶",
+          "Pinnacles"
+        ]
+      },
+      {
+        "x": 0.535,
+        "y": 0.567,
+        "side": 0.217,
+        "label": [
+          "圆饰",
+          "Round ornament"
+        ]
+      }
+    ]
+  },
+  "ng46654": {
+    "alt": [
+      "蓝天下，教堂尖顶和墙柱亮成一片奶黄，拱门里透出紫色和橘色。画面左下，几笔蓝绿点出门前小小的人影。",
+      "Creamy yellow pinnacles rise against blue sky. Violet and orange strokes fill the cathedral doorways. At the foot of the building on the left, a few tiny figures stand out in green and blue."
+    ],
+    "details": [
+      {
+        "x": 0.568,
+        "y": 0.382,
+        "side": 0.498,
+        "label": [
+          "拱内光",
+          "Light in the arch"
+        ]
+      },
+      {
+        "x": 0.565,
+        "y": 0.172,
+        "side": 0.516,
+        "label": [
+          "尖顶",
+          "Pinnacles"
+        ]
+      },
+      {
+        "x": 0.222,
+        "y": 0.931,
+        "side": 0.188,
+        "label": [
+          "门前人影",
+          "Figures at the door"
+        ]
+      }
+    ]
+  },
+  "ng61368": {
+    "alt": [
+      "白裙女孩歪靠在右边一把蓝扶手椅上，一只手枕在脑后，两条腿伸开，露出条纹袜。左边同样宽大的椅子里，一只小狗蜷成一团。",
+      "In a roomy blue armchair on the right, a girl in white leans back with one hand behind her head. Striped socks show above black shoes. A small dog curls up in another chair opposite."
+    ],
+    "details": [
+      {
+        "x": 0.128,
+        "y": 0.451,
+        "side": 0.374,
+        "label": [
+          "小狗",
+          "Small dog"
+        ]
+      },
+      {
+        "x": 0.724,
+        "y": 0.306,
+        "side": 0.569,
+        "label": [
+          "椅中女孩",
+          "Girl in the chair"
+        ]
+      },
+      {
+        "x": 0.467,
+        "y": 0.834,
+        "side": 0.279,
+        "label": [
+          "条纹袜",
+          "Striped sock"
+        ]
+      }
+    ]
+  },
+  "435809": {
+    "alt": [
+      "金黄的麦田从脚下一直铺到远处村庄。左边两人俯身割麦，右边一群人坐在大树下吃饭。旁边有人躺着，一条手臂举过头顶，两腿伸得笔直。",
+      "Two people cut grain on the left. Under a tree on the right, a group sits eating while one person lies sprawled beside them. Beyond the golden fields are a village and pale water."
+    ],
+    "details": [
+      {
+        "x": 0.542,
+        "y": 0.838,
+        "side": 0.288,
+        "label": [
+          "树下歇脚",
+          "Resting under a tree"
+        ]
+      },
+      {
+        "x": 0.176,
+        "y": 0.761,
+        "side": 0.394,
+        "label": [
+          "割麦",
+          "Reaping"
+        ]
+      },
+      {
+        "x": 0.398,
+        "y": 0.415,
+        "side": 0.24,
+        "label": [
+          "远处村庄",
+          "Distant village"
+        ]
+      }
+    ]
+  },
+  "53423-DP704940": {
+    "alt": [
+      "六扇屏风下方横着一条银灰色的宽带。两道树干从左边金地上升起，向右伸展。白樱花和红褐色的叶子从画面上沿一簇簇垂下来。",
+      "A broad silver-grey band runs along the bottom of six gold panels. Two trunks rise on the left and reach right. Clusters of white cherry blossoms and russet leaves hang from the top edge."
+    ],
+    "details": [
+      {
+        "x": 0.737,
+        "y": 0.289,
+        "side": 0.274,
+        "label": [
+          "樱花枝",
+          "Cherry blossoms"
+        ]
+      },
+      {
+        "x": 0.235,
+        "y": 0.344,
+        "side": 0.178,
+        "label": [
+          "斑驳树皮",
+          "Mottled bark"
+        ]
+      },
+      {
+        "x": 0.109,
+        "y": 0.584,
+        "side": 0.296,
+        "label": [
+          "落款印章",
+          "Signature and seal"
+        ]
+      }
+    ]
+  },
+  "436527": {
+    "alt": [
+      "右边一棵果树伸出紫褐色的曲枝，浅色小花疏疏落在枝头。左边一排树往远处退去。树下斜放着一把木耙，草里夹着一道道红棕色的短笔。",
+      "A fruit tree on the right spreads dark, crooked branches dotted with pale blossoms. Smaller trees recede on the left. A wooden rake lies at an angle among short red and green strokes of grass."
+    ],
+    "details": [
+      {
+        "x": 0.701,
+        "y": 0.366,
+        "side": 0.487,
+        "label": [
+          "深色枝杈",
+          "Dark branches"
+        ]
+      },
+      {
+        "x": 0.765,
+        "y": 0.746,
+        "side": 0.297,
+        "label": [
+          "木耙",
+          "Wooden rake"
+        ]
+      },
+      {
+        "x": 0.237,
+        "y": 0.145,
+        "side": 0.28,
+        "label": [
+          "枝头花",
+          "Blossoms overhead"
+        ]
+      }
+    ]
+  },
+  "cm136510": {
+    "alt": [
+      "画里望不见岸。紫蓝的水面往下渐渐转绿，浅色睡莲在上方聚成一片。右下角水色最深，冒出两点橙红。",
+      "No shore in sight. The violet water turns green toward the bottom. Pale lily pads cluster high up, with two flecks of orange and red in the dark water at lower right."
+    ],
+    "details": [
+      {
+        "x": 0.8491176470588235,
+        "y": 0.8608475648323846,
+        "side": 0.22896900695762176,
+        "label": [
+          "暗水红花",
+          "Red on dark water"
+        ]
+      },
+      {
+        "x": 0.5930882352941177,
+        "y": 0.2292852624920936,
+        "side": 0.3927893738140417,
+        "label": [
+          "浮叶成片",
+          "Raft of lily pads"
+        ]
+      },
+      {
+        "x": 0.14205882352941177,
+        "y": 0.5717900063251107,
+        "side": 0.46173308032890575,
+        "label": [
+          "斜斜一串",
+          "Drifting apart"
+        ]
+      }
+    ]
+  },
+  "49143-DP-19449-006": {
+    "alt": [
+      "淡墨从左下斜着洇到右上。两只黑鸟，一只仰着尖嘴，一只扭头把嘴贴在背上。还有两只小鸟，胸口几乎没用墨。",
+      "A grey wash climbs from lower left to upper right. One dark bird tips its bill up, another rests its bill on its back. Two smaller birds have breasts of bare paper."
+    ],
+    "details": [
+      {
+        "x": 0.193875,
+        "y": 0.6850129198966408,
+        "side": 0.5348837209302325,
+        "label": [
+          "一大一小",
+          "Two birds together"
+        ]
+      },
+      {
+        "x": 0.516,
+        "y": 0.5260981912144703,
+        "side": 0.6077519379844961,
+        "label": [
+          "回头的鸟",
+          "Looking back"
+        ]
+      },
+      {
+        "x": 0.856,
+        "y": 0.26304909560723516,
+        "side": 0.4992248062015504,
+        "label": [
+          "墨点白胸",
+          "Spotted breast"
+        ]
+      }
+    ]
+  },
+  "ng61244": {
+    "alt": [
+      "左边一朵粉红兰花舒展开来，右边三只蜂鸟围着一窝白蛋，一只还悬在空中。最右那只仰着头，红尾巴一直垂到底下。",
+      "A large pink orchid opens on the left. Three hummingbirds gather around a nest with two white eggs. One hovers above it. The bird on the far right lifts its bill, its long red tail hanging down."
+    ],
+    "details": [
+      {
+        "x": 0.8830555555555556,
+        "y": 0.7039882912550312,
+        "side": 0.26491035492133186,
+        "label": [
+          "红尾蜂鸟",
+          "Red tail"
+        ]
+      },
+      {
+        "x": 0.6770833333333334,
+        "y": 0.5270764727405781,
+        "side": 0.4650567142334431,
+        "label": [
+          "巢上双鸟",
+          "Above the nest"
+        ]
+      },
+      {
+        "x": 0.3169444444444444,
+        "y": 0.45115257958287597,
+        "side": 0.5788510793999269,
+        "label": [
+          "粉红兰花",
+          "Pink orchid"
+        ]
+      }
+    ]
+  },
+  "918293": {
+    "alt": [
+      "两只橙褐小鸟一上一下，细细的浅线一道道勾出黑翅膀。上面那只头顶快碰到垂下的粉花，下面那只俯身朝左看。",
+      "Fine pale lines pick out the dark wings of two russet birds. A drooping pink flower almost touches the upper bird’s head. Below, the other leans down to the left."
+    ],
+    "details": [
+      {
+        "x": 0.4171112804878049,
+        "y": 0.405875,
+        "side": 0.4188262195121951,
+        "label": [
+          "花下停枝",
+          "Under the flower"
+        ]
+      },
+      {
+        "x": 0.6960746951219512,
+        "y": 0.655125,
+        "side": 0.39214939024390244,
+        "label": [
+          "俯身的小鸟",
+          "Leaning down"
+        ]
+      },
+      {
+        "x": 0.4500762195121951,
+        "y": 0.176,
+        "side": 0.33689024390243905,
+        "label": [
+          "叶脉分岔",
+          "Branching veins"
+        ]
+      }
+    ]
+  },
+  "438015": {
+    "alt": [
+      "两边的深色树干斜向河面，夹着一片银灰色的水。带烟囱的船停在近岸，船底下的倒影碎成蓝、绿、红的小点。",
+      "Dark trunks lean in from either side of a silvery river. A boat with a tall smokestack lies near the bank. Its reflection breaks into dots of blue, green and red."
+    ],
+    "details": [
+      {
+        "x": 0.5560220414589346,
+        "y": 0.6420817369093231,
+        "side": 0.36909323116219667,
+        "label": [
+          "船和倒影",
+          "Boat and reflection"
+        ]
+      },
+      {
+        "x": 0.20493308842823407,
+        "y": 0.5399106002554278,
+        "side": 0.37994891443167306,
+        "label": [
+          "树下小舟",
+          "Beneath the trees"
+        ]
+      },
+      {
+        "x": 0.4559170821306744,
+        "y": 0.3478607918263091,
+        "side": 0.22509578544061304,
+        "label": [
+          "对岸红屋顶",
+          "Distant red roofs"
+        ]
+      }
+    ]
+  },
+  "ng46569": {
+    "alt": [
+      "右边划船的人背朝我们，深蓝衣袖伸到画面中间。黄绿的桨斜穿过小船，对面一位戴浅色帽子的女子怀里斜躺着个孩子。",
+      "The rower’s back fills the right side. His dark blue sleeve reaches toward the middle. Across a yellow-green oar, a child in pink lies sideways in the arms of a woman in a pale hat."
+    ],
+    "details": [
+      {
+        "x": 0.4609615384615385,
+        "y": 0.2860371672526369,
+        "side": 0.5640381717729784,
+        "label": [
+          "怀里的孩子",
+          "Child in pink"
+        ]
+      },
+      {
+        "x": 0.17615384615384616,
+        "y": 0.5961828227021597,
+        "side": 0.43294826720241086,
+        "label": [
+          "桨搭船舷",
+          "Oar and gunwale"
+        ]
+      },
+      {
+        "x": 0.7888461538461539,
+        "y": 0.26619789050728276,
+        "side": 0.49422400803616273,
+        "label": [
+          "蓝帽侧影",
+          "Blue cap in profile"
+        ]
+      }
+    ]
+  },
+  "get95": {
+    "alt": [
+      "雪地上两垛麦子，左边小，右边大。尖顶一面泛红，一面沾满蓝白的雪。蓝影子往右拖得很长，身后露出一排淡淡的屋顶。",
+      "Two grainstacks stand in the snow, the smaller on the left. Their pointed tops turn from rust to icy blue. Long blue shadows stretch to the right. Pale roofs show behind them."
+    ],
+    "details": [
+      {
+        "x": 0.23384615384615384,
+        "y": 0.6130382775119617,
+        "side": 0.43779904306220097,
+        "label": [
+          "远处麦垛",
+          "Smaller stack"
+        ]
+      },
+      {
+        "x": 0.6540384615384616,
+        "y": 0.4249401913875598,
+        "side": 0.43600478468899523,
+        "label": [
+          "尖顶积雪",
+          "Snow on top"
+        ]
+      },
+      {
+        "x": 0.8559615384615384,
+        "y": 0.6958732057416268,
+        "side": 0.416866028708134,
+        "label": [
+          "屋顶与蓝影",
+          "Roof and shadow"
+        ]
+      }
+    ]
+  },
+  "11145": {
+    "alt": [
+      "蓝天下，一个戴宽檐帽的人背对我们，两手握着长柄，弯镰刀伸向左边。金黄的麦穗高到他肩头，脚边的麦秆已经倒了一片。",
+      "Under a blue sky, a man in a broad hat faces away, gripping a scythe. Its blade curves out to the left. Golden wheat reaches his shoulders. Cut stalks lie at his feet."
+    ],
+    "details": [
+      {
+        "x": 0.4968114786767637,
+        "y": 0.43930817610062894,
+        "side": 0.6257861635220126,
+        "label": [
+          "麦田白衫",
+          "White shirt in wheat"
+        ]
+      },
+      {
+        "x": 0.3148664806695895,
+        "y": 0.5691823899371069,
+        "side": 0.4817610062893082,
+        "label": [
+          "弯镰刀",
+          "Curved blade"
+        ]
+      },
+      {
+        "x": 0.2929453965723396,
+        "y": 0.2811320754716981,
+        "side": 0.2339622641509434,
+        "label": [
+          "弯下的麦穗",
+          "Bending wheat"
+        ]
+      }
+    ]
+  },
+  "436530": {
+    "alt": [
+      "黄绿的墙前，粉白花簇往两边沉，深绿的长叶却尖尖地往上挑。深蓝的花壶露出一只圆把，左下角斜放着本黄皮书。",
+      "Against a yellow-green wall, pink and white flowers droop on either side of a patterned blue jug. Long green leaves curl upward. A yellow book lies at an angle on the left."
+    ],
+    "details": [
+      {
+        "x": 0.8129099973760168,
+        "y": 0.42108626198083066,
+        "side": 0.40191693290734826,
+        "label": [
+          "尖叶垂花",
+          "Pointed leaves"
+        ]
+      },
+      {
+        "x": 0.21306743636840725,
+        "y": 0.7460063897763578,
+        "side": 0.48115015974440895,
+        "label": [
+          "黄皮书",
+          "Yellow book"
+        ]
+      },
+      {
+        "x": 0.5839674626082393,
+        "y": 0.6458466453674121,
+        "side": 0.42715654952076676,
+        "label": [
+          "壶把弯弯",
+          "Curved jug handle"
+        ]
+      }
+    ]
+  },
+  "ng53123": {
+    "alt": [
+      "白盘向前倾，红黄果子挤在一起，有一颗单独搁在右边桌沿。左后方的高壶上有绿叶纹，旁边的玻璃杯闪着一点白。",
+      "Red and yellow fruit crowd a white dish tilted toward us. One piece sits alone at the table’s right edge. Behind it all, a glass gleams beside a tall jug painted with green leaves."
+    ],
+    "details": [
+      {
+        "x": 0.5609615384615385,
+        "y": 0.49908298945437873,
+        "side": 0.5708390646492435,
+        "label": [
+          "白盘堆果",
+          "Fruit piled high"
+        ]
+      },
+      {
+        "x": 0.25711538461538463,
+        "y": 0.36290692342961944,
+        "side": 0.5900962861072903,
+        "label": [
+          "绿叶纹壶",
+          "Leaf-patterned jug"
+        ]
+      },
+      {
+        "x": 0.8388461538461538,
+        "y": 0.42916093535075656,
+        "side": 0.34112792297111416,
+        "label": [
+          "桌边一颗",
+          "One at the edge"
+        ]
+      }
+    ]
+  },
+  "41154": {
+    "alt": [
+      "左下角几棵细树从石头间长出来，枝上零零落落点着几笔墨。隔着大片没画波纹的水，远山只占窄窄一条，右边落着几行字。",
+      "Slender trees rise among rocks at lower left, their leaves a scattering of ink marks. Across a wide stretch of unmarked water runs a narrow ridge. Columns of writing descend on the right."
+    ],
+    "details": [
+      {
+        "x": 0.3300561797752809,
+        "y": 0.505125,
+        "side": 0.4819422150882825,
+        "label": [
+          "疏枝墨叶",
+          "Scattered ink leaves"
+        ]
+      },
+      {
+        "x": 0.5389245585874799,
+        "y": 0.265,
+        "side": 0.3900481540930979,
+        "label": [
+          "淡墨远山",
+          "Pale distant hill"
+        ]
+      },
+      {
+        "x": 0.3140048154093098,
+        "y": 0.782875,
+        "side": 0.40409309791332265,
+        "label": [
+          "树下山石",
+          "Rocks under trees"
+        ]
+      }
+    ]
+  },
+  "437980": {
+    "alt": [
+      "两棵深绿的柏树挤在左边，高的那棵伸出了画面。树梢、白云和山下的黄草都打着旋，右上方挂着一弯细黄月亮。",
+      "Two dark cypresses crowd the left, the taller one reaching beyond the picture. The treetops, white clouds and yellow grass all curl and swirl. A thin yellow crescent hangs at upper right."
+    ],
+    "details": [
+      {
+        "x": 0.7869241192411924,
+        "y": 0.18511552928533045,
+        "side": 0.3638211382113821,
+        "label": [
+          "黄月白云",
+          "Crescent and clouds"
+        ]
+      },
+      {
+        "x": 0.3099593495934959,
+        "y": 0.2372380440623321,
+        "side": 0.5020325203252033,
+        "label": [
+          "深绿柏树",
+          "Two cypresses"
+        ]
+      },
+      {
+        "x": 0.7601626016260162,
+        "y": 0.7372380440623321,
+        "side": 0.4159891598915989,
+        "label": [
+          "山脚草浪",
+          "Waves of grass"
+        ]
+      }
+    ]
+  },
+  "10497": {
+    "alt": [
+      "左边一棵断了枝的大树斜伸进乌云。右边的河水却亮得发白，绕着一片田地兜了个圈。近处石头后面藏着一个戴高帽的人，身旁立着画架。",
+      "On the left, a tree with broken branches leans into storm clouds. To the right, a bright river loops around fields. In the foreground, rocks half hide a figure at an easel."
+    ],
+    "details": [
+      {
+        "x": 0.628875,
+        "y": 0.6818514452982071,
+        "side": 0.5718990120746432,
+        "label": [
+          "绕田的河",
+          "River around fields"
+        ]
+      },
+      {
+        "x": 0.56,
+        "y": 0.9008415660446396,
+        "side": 0.12586900841566045,
+        "label": [
+          "石后画架",
+          "Hidden easel"
+        ]
+      },
+      {
+        "x": 0.189875,
+        "y": 0.6869740212221003,
+        "side": 0.5279912184412733,
+        "label": [
+          "斜树断枝",
+          "Broken branches"
+        ]
+      }
+    ]
+  },
+  "20639": {
+    "alt": [
+      "云占了小半幅画，左边灰沉沉的，右边透出桃色。宽宽几笔在黄褐色的山脚下绕出河湾，近处崖边斜挑着一抹伞形的红棕色。",
+      "Clouds fill nearly half the picture, grey on the left and peach on the right. Broad strokes trace a river bend below ochre hills. A reddish brown dab like a tilted umbrella marks the near cliff."
+    ],
+    "details": [
+      {
+        "x": 0.6500892629431267,
+        "y": 0.6419853539462979,
+        "side": 0.5939788445890968,
+        "label": [
+          "金色河湾",
+          "Golden bend"
+        ]
+      },
+      {
+        "x": 0.7769701606732976,
+        "y": 0.8150935720097641,
+        "side": 0.2510170870626526,
+        "label": [
+          "棕红伞形",
+          "Umbrella shape"
+        ]
+      },
+      {
+        "x": 0.3969650599336904,
+        "y": 0.3671684296175753,
+        "side": 0.596826688364524,
+        "label": [
+          "林上灰云",
+          "Clouds over trees"
+        ]
+      }
+    ]
+  },
+  "ng136014": {
+    "alt": [
+      "三只黄绿色的梨，后面两只竖着，前面一只斜躺着，长梗朝左下角伸。梨身是一块块短笔触拼起来的，挨在一起的地方压着深青色的影子。",
+      "Two yellow-green pears stand behind a third lying on its side, its stem pointing down to the left. Short blocks of colour round out the fruit. Deep blue-green shadows gather where the pears meet."
+    ],
+    "details": [
+      {
+        "x": 0.43884615384615383,
+        "y": 0.6840260390585878,
+        "side": 0.6159238858287431,
+        "label": [
+          "横卧的梨",
+          "Pear lying sideways"
+        ]
+      },
+      {
+        "x": 0.7159615384615384,
+        "y": 0.20605908863294942,
+        "side": 0.3740610916374562,
+        "label": [
+          "弯梨梗",
+          "Curved stem"
+        ]
+      },
+      {
+        "x": 0.49096153846153845,
+        "y": 0.49499248873309964,
+        "side": 0.45618427641462195,
+        "label": [
+          "三梨之间",
+          "Between three pears"
+        ]
+      }
+    ]
+  },
+  "ng45986": {
+    "alt": [
+      "红黄果子在盘里堆得冒尖，盘外还散着几颗。左边的花布打了好几个褶，褶里窝着一把彩色小壶，白布从盘边一直垂到桌下。",
+      "Red and yellow fruit are heaped on a plate, with a few scattered on the table. A painted jug nestles in folds of patterned fabric on the left. A white cloth hangs over the front edge."
+    ],
+    "details": [
+      {
+        "x": 0.6101923076923077,
+        "y": 0.5751681075888568,
+        "side": 0.4807877041306436,
+        "label": [
+          "满盘红黄",
+          "Reds and yellows"
+        ]
+      },
+      {
+        "x": 0.2809615384615385,
+        "y": 0.4272334293948127,
+        "side": 0.329971181556196,
+        "label": [
+          "褶间彩壶",
+          "Jug among folds"
+        ]
+      },
+      {
+        "x": 0.32596153846153847,
+        "y": 0.7490393852065321,
+        "side": 0.45196926032660906,
+        "label": [
+          "白布垂落",
+          "Draped white cloth"
+        ]
+      }
+    ]
+  },
+  "437658": {
+    "alt": [
+      "河岸草地上到处是人，近处的树荫里站着一位撑深色伞的女子。往亮处看，一把红伞下面，一大一小并肩站着，小的穿一身白。",
+      "People sit and stand along the grassy riverbank. A woman with a dark parasol looms in the shade on the right. Out in the light, a child in white stands beside an adult under a red parasol."
+    ],
+    "details": [
+      {
+        "x": 0.47396630934150075,
+        "y": 0.3952702702702703,
+        "side": 0.6193693693693694,
+        "label": [
+          "红伞白衣",
+          "Red parasol"
+        ]
+      },
+      {
+        "x": 0.11587544665645738,
+        "y": 0.21921921921921922,
+        "side": 0.23723723723723725,
+        "label": [
+          "河上白帆",
+          "White sail"
+        ]
+      },
+      {
+        "x": 0.6881061766207248,
+        "y": 0.8078078078078078,
+        "side": 0.29429429429429427,
+        "label": [
+          "猴子卷尾",
+          "Monkey’s curled tail"
+        ]
+      }
+    ]
+  },
+  "459117": {
+    "alt": [
+      "河水从左边露出来，岸上一大片黄绿色的草地。树下稀稀落落几个人影，左边一站一坐，右下角有个人屈起膝盖，低着头坐在暗处。",
+      "The river shows through on the left beside a sweep of yellow-green grass. One figure stands and another sits by the water. At lower right, someone sits in shadow with knees drawn up and head bowed."
+    ],
+    "details": [
+      {
+        "x": 0.178875,
+        "y": 0.732985305491106,
+        "side": 0.4048723897911833,
+        "label": [
+          "一站一坐",
+          "Standing and sitting"
+        ]
+      },
+      {
+        "x": 0.352,
+        "y": 0.5781129156999226,
+        "side": 0.4238205723124517,
+        "label": [
+          "树荫里",
+          "Under the tree"
+        ]
+      },
+      {
+        "x": 0.68,
+        "y": 0.7838360402165506,
+        "side": 0.30703789636504253,
+        "label": [
+          "屈膝坐",
+          "Knees drawn up"
+        ]
+      }
+    ]
+  },
+  "cm125234": {
+    "alt": [
+      "天和海都是蓝的。右边一段浅粉色的崖壁直落到滩上，崖下散着针尖似的小人影，水面一层层横着金色、粉色和蓝色的短线。",
+      "A pink cliff drops to the beach on the right, between blue sky and blue water. Tiny figures stand at its foot. Short horizontal strokes of gold, pink and blue ripple across the foreground."
+    ],
+    "details": [
+      {
+        "x": 0.6270588235294118,
+        "y": 0.5271132376395534,
+        "side": 0.5311004784688995,
+        "label": [
+          "浅粉海崖",
+          "Pink cliff"
+        ]
+      },
+      {
+        "x": 0.58,
+        "y": 0.5821371610845295,
+        "side": 0.15709728867623604,
+        "label": [
+          "滩上人影",
+          "Beach figures"
+        ]
+      },
+      {
+        "x": 0.8869117647058824,
+        "y": 0.4910287081339713,
+        "side": 0.25318979266347685,
+        "label": [
+          "坡下蓝屋顶",
+          "Blue roof"
+        ]
+      }
+    ]
+  },
+  "45636": {
+    "alt": [
+      "近处几棵细树并排长在起起伏伏的石岸上。越过水面，左边一座山高高拱起，右边只露出一点山尖。几方红印沿山的左缘排下来。",
+      "Slender trees stand side by side on a rocky bank. Across the water, a tall mountain rises on the left, with a smaller peak to the right. Red seals line the left edge."
+    ],
+    "details": [
+      {
+        "x": 0.46986859990937924,
+        "y": 0.633,
+        "side": 0.5718169460806525,
+        "label": [
+          "岸边树丛",
+          "Trees on the bank"
+        ]
+      },
+      {
+        "x": 0.43520616221114633,
+        "y": 0.205875,
+        "side": 0.27322156773901224,
+        "label": [
+          "淡墨山顶",
+          "Summit in ink"
+        ]
+      },
+      {
+        "x": 0.551880380607159,
+        "y": 0.831,
+        "side": 0.39601268690530134,
+        "label": [
+          "石间浅水",
+          "Water between rocks"
+        ]
+      }
+    ]
+  },
+  "436534": {
+    "alt": [
+      "一大捧白玫瑰从绿瓶口漫出来，花瓣卷着蓝边，深绿的尖叶间露出花苞。浅绿背景下方有一道蓝线，桌上还落着一朵花。",
+      "White roses spill from a green vase. Blue lines curl around the petals and buds peek through dark leaves. A blue line separates the pale green wall from the table, where one bloom has fallen."
+    ],
+    "details": [
+      {
+        "x": 0.788127565519419,
+        "y": 0.903,
+        "side": 0.21597726555099464,
+        "label": [
+          "桌上落花",
+          "Fallen bloom"
+        ]
+      },
+      {
+        "x": 0.6248815914114304,
+        "y": 0.218,
+        "side": 0.24186927691821913,
+        "label": [
+          "蓝边玫瑰",
+          "Blue-edged rose"
+        ]
+      },
+      {
+        "x": 0.5350489422166088,
+        "y": 0.745875,
+        "side": 0.6160404167982317,
+        "label": [
+          "绿瓶白花",
+          "Green vase"
+        ]
+      }
+    ]
+  },
+  "670922": {
+    "alt": [
+      "浅色扇面上，左边一截淡墨树干伸出细枝，沿着上面的弧线挑起两簇白花。右边几片叶子红褐透亮，花苞托在细绿梗上。",
+      "On a pale fan, a fine branch reaches right from a grey trunk. Two clusters of white blossoms follow the upper curve. Rust-red leaves stand out beside buds on slender green stems."
+    ],
+    "details": [
+      {
+        "x": 0.608,
+        "y": 0.4620253164556962,
+        "side": 0.23584277148567623,
+        "label": [
+          "红叶白樱",
+          "White blossoms, russet leaves"
+        ]
+      },
+      {
+        "x": 0.398,
+        "y": 0.4300466355762825,
+        "side": 0.3111259160559627,
+        "label": [
+          "墨干花枝",
+          "Trunk and blossoms"
+        ]
+      },
+      {
+        "x": 0.236875,
+        "y": 0.6020986009327115,
+        "side": 0.2088607594936709,
+        "label": [
+          "斜款朱印",
+          "Signature and seal"
+        ]
+      }
+    ]
+  },
+  "10481": {
+    "alt": [
+      "远处的雪峰从画面左边亮起来，近处浓密的树林间，一道白瀑落进金色的水潭。顺着左下角那条小路，还能找到十字架旁的两个人。",
+      "A snow peak shines in the distance on the left. Closer, a white waterfall drops through dense woods into a golden pool. A path at lower left leads to two figures beside a cross."
+    ],
+    "details": [
+      {
+        "x": 0.6109944896352664,
+        "y": 0.7739399714149595,
+        "side": 0.39018580276322057,
+        "label": [
+          "林中白瀑",
+          "Waterfall in woods"
+        ]
+      },
+      {
+        "x": 0.17698766727892942,
+        "y": 0.3118151500714626,
+        "side": 0.5140543115769414,
+        "label": [
+          "云间雪峰",
+          "Snow peak"
+        ]
+      },
+      {
+        "x": 0.30097087378640774,
+        "y": 0.8251548356360171,
+        "side": 0.18008575512148642,
+        "label": [
+          "十字架旁",
+          "Beside the cross"
+        ]
+      }
+    ]
+  },
+  "49175": {
+    "alt": [
+      "褐色扇面上，山岭一层叠一层，浓黑的树叶间露出几处屋顶。沿着扇子的上沿写着一排小字，左下方有个人微微弯着腰过桥。",
+      "Ridges overlap across a brown fan. Roofs peek through clusters of inky leaves. Short columns of writing follow the upper curve. At lower left, a tiny figure bends forward on a bridge."
+    ],
+    "details": [
+      {
+        "x": 0.3100253807106599,
+        "y": 0.6658792650918636,
+        "side": 0.2220472440944882,
+        "label": [
+          "过桥人",
+          "Crossing the bridge"
+        ]
+      },
+      {
+        "x": 0.5010152284263959,
+        "y": 0.23097112860892388,
+        "side": 0.29816272965879265,
+        "label": [
+          "山巅小字",
+          "Writing above peaks"
+        ]
+      },
+      {
+        "x": 0.5550761421319796,
+        "y": 0.5217847769028872,
+        "side": 0.31601049868766407,
+        "label": [
+          "树枝成拱",
+          "Arching tree"
+        ]
+      }
+    ]
+  }
+}

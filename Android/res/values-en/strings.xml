@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Fieldpost</string>
+    <string name="no_chooser">No document picker available.</string>
+    <string name="no_browser">No browser available for this link.</string>
+    <string name="retry">Reopen</string>
+    <string name="incompatible">The artwork could not open. Enable or update your system WebView, or open the web edition in a browser.</string>
+    <string name="recover">The viewer closed unexpectedly. Reopen to find saved cards in Letters.</string>
+    <string name="bad_import">Choose a readable JSON backup, up to 32 MiB.</string>
+    <string name="restored">File saved.</string>
+    <string name="interrupted">Save interrupted. Please export again.</string>
+</resources>

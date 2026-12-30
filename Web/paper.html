@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F8F5EC">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>寄景 · Fieldpost</title>
+<link rel="icon" href="@@ICON@@">
+<style>
+@@STYLES@@
+</style>
+</head>
+<body>
+<div id="folio">
+  <div class="waiting"><i>寄景</i><em>Fieldpost</em></div>
+  <noscript>请在启用 JavaScript 的浏览器中打开。<br>Open in a browser with JavaScript enabled.</noscript>
+</div>
+<dialog id="leaf" aria-labelledby="leaf-title"></dialog>
+<div id="notices" role="status" aria-live="polite" aria-atomic="true"></div>
+<div id="reader" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+<input type="file" accept=".json,application/json" id="read-pocket" hidden>
+<script id="catalogue" type="application/json">@@MUSEUM@@</script>
+<script id="credits" type="application/json">@@CREDITS@@</script>
+@@MEDIA@@
+<script>
+(()=>{
+'use strict';
+@@CODE@@
+})();
+</script>
+</body>
+</html>

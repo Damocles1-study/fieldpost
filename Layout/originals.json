@@ -1,0 +1,482 @@
+[
+  {
+    "id": "436535",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+    "source_px": [
+      4000,
+      3184
+    ],
+    "file": "436535-hd.jpg",
+    "sha256": "b46d02a42fd3bb13b022cefc5beaa997b1d7a28cd7b53e4413d940aa0dc4014d"
+  },
+  {
+    "id": "ng61379",
+    "digital": "https://api.nga.gov/iiif/99758d9d-c10b-4d02-a198-7e49afb1f3a6/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2098,
+      2600
+    ],
+    "file": "ng61379-hd.jpg",
+    "sha256": "8c24fac738ec6f08075cc3bfc02b37da1caa571b4bf9356fd9f6aa661c09cf95"
+  },
+  {
+    "id": "ng74796",
+    "digital": "https://api.nga.gov/iiif/0b9cefb5-1ee4-401a-8154-8d4039191a28/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      2096
+    ],
+    "file": "ng74796-hd.jpg",
+    "sha256": "04ce1e40f9ad6ca04aadce002ee5bfbc634c32d007fac8c3f634c54d37d74d2f"
+  },
+  {
+    "id": "39664",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DT231.jpg",
+    "source_px": [
+      2000,
+      970
+    ],
+    "file": "39664-hd.jpg",
+    "sha256": "fe0d3180cc6743532e20aaafe6dd59f3ce1d68757222ef1562a5ba339014136f"
+  },
+  {
+    "id": "49173-spread",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP-24859-005.jpg",
+    "source_px": [
+      3501,
+      2736
+    ],
+    "file": "49173-spread.jpg",
+    "sha256": "2170c06d20e9884ffa2351b887dc74dd9dd0882c54d5c2d6f6b4220adb6671d3"
+  },
+  {
+    "id": "286418",
+    "digital": "https://images.metmuseum.org/CRDImages/ph/original/DP138138.jpg",
+    "source_px": [
+      3958,
+      2006
+    ],
+    "file": "286418-hd.jpg",
+    "sha256": "3098d84a401d2c19bf9579d5b753da8ab81220ee1c3927d7b31504ae26e035cf"
+  },
+  {
+    "id": "cm135382",
+    "digital": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_print.jpg",
+    "source_px": [
+      2732,
+      3400
+    ],
+    "file": "cm135382-hd.jpg",
+    "sha256": "aa613d8993142ae625367099f56b9173d75c45a6b17eb48fceca9673d3909756"
+  },
+  {
+    "id": "ng52178",
+    "digital": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1950
+    ],
+    "file": "ng52178-hd.jpg",
+    "sha256": "6a802693b789276602f0eda1168b52fa30c25aaac347bdb9840649fbee76b41c"
+  },
+  {
+    "id": "ng61377",
+    "digital": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1669
+    ],
+    "file": "ng61377-hd.jpg",
+    "sha256": "711d1bf09ec4eccee3ca1b322b769f8facaeb26a4cbe36fb17310ca267b919b2"
+  },
+  {
+    "id": "ng46658",
+    "digital": "https://api.nga.gov/iiif/5f0f2f71-1428-4fc7-a951-0fab4fe39ffd/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1677
+    ],
+    "file": "ng46658-hd.jpg",
+    "sha256": "0765835d476604c42e7ba39d9c80888f59bcf4be19cfe73e7c035c4d04477d1b"
+  },
+  {
+    "id": "436528",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
+    "source_px": [
+      4000,
+      3172
+    ],
+    "file": "436528-hd.jpg",
+    "sha256": "6b851d821d565e61817250b272417c79721724f8dba2deaffe9b4c9ca4c35685"
+  },
+  {
+    "id": "291506",
+    "digital": "https://images.metmuseum.org/CRDImages/ph/original/DP-17302-012.jpg",
+    "source_px": [
+      3266,
+      4000
+    ],
+    "file": "291506-hd.jpg",
+    "sha256": "c905f7b79a6bf7112a6823fdcca1200333fffa424bec23e8b1c45d1a2a02ecf8"
+  },
+  {
+    "id": "40508",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP153682.jpg",
+    "source_px": [
+      3919,
+      951
+    ],
+    "file": "40508-hd.jpg",
+    "sha256": "8e5d00f8333b53afe598056bb4d1ca962f2d11ec549f757f55a69afa6b081615"
+  },
+  {
+    "id": "ng66425",
+    "digital": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1551
+    ],
+    "file": "ng66425-hd.jpg",
+    "sha256": "53d349da387da4ec3cd8f3108d548083dcd25762b3e397712fcd2e2a78d33482"
+  },
+  {
+    "id": "ng52189",
+    "digital": "https://api.nga.gov/iiif/9fc88734-2f9a-4da8-8d46-2b570b201223/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2078,
+      2600
+    ],
+    "file": "ng52189-hd.jpg",
+    "sha256": "5c6b001457b76e588a98a5f4fc373440bd3591e8dbf13de5fe40be3b0eab6eed"
+  },
+  {
+    "id": "436524",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP-41223-001.jpg",
+    "source_px": [
+      4000,
+      2826
+    ],
+    "file": "436524-hd.jpg",
+    "sha256": "ba7160774025633fab2891c33840d8316af28e5c1eba8f79a48115a065391f3c"
+  },
+  {
+    "id": "45434",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP130155.jpg",
+    "source_px": [
+      3859,
+      2594
+    ],
+    "file": "45434-hd.jpg",
+    "sha256": "530cef0c7f4b516e5a0aea566cbf2616711bfde0d2e341bb94b14756094d682a"
+  },
+  {
+    "id": "55433",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP130156.jpg",
+    "source_px": [
+      2650,
+      3860
+    ],
+    "file": "55433-hd.jpg",
+    "sha256": "17c1ee8bd3a8089d11bd83a6728351b1609a523887d693f81c9a6aee36134a31"
+  },
+  {
+    "id": "ng46524",
+    "digital": "https://api.nga.gov/iiif/413faf9b-5d86-468a-8363-eea43c7fe9ba/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      1681,
+      2600
+    ],
+    "file": "ng46524-hd.jpg",
+    "sha256": "dc84f128e0b69d88824465dae98d28210db9f2582c6d3a3c69fb50d34852a295"
+  },
+  {
+    "id": "ng46654",
+    "digital": "https://api.nga.gov/iiif/b9b6782a-cbf0-4e36-84da-98af87891775/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      1703,
+      2600
+    ],
+    "file": "ng46654-hd.jpg",
+    "sha256": "cfe28199781fff9a4a4adea4263178d347afdbb507d3c84f378b2820401e93a2"
+  },
+  {
+    "id": "ng61368",
+    "digital": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1742
+    ],
+    "file": "ng61368-hd.jpg",
+    "sha256": "6effc0ebbd6107bdb36e17eb37c03093eb791c36adb6b6c13139438a901ac471"
+  },
+  {
+    "id": "435809",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+    "source_px": [
+      3811,
+      2809
+    ],
+    "file": "435809-hd.jpg",
+    "sha256": "3d2a611f7787bee1a38ba1e9976535ea5497c2e4a26cd52ae2142c5f74dc6a49"
+  },
+  {
+    "id": "53423-DP704940",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP704940.jpg",
+    "source_px": [
+      4000,
+      1959
+    ],
+    "file": "53423-DP704940.jpg",
+    "sha256": "21a981b2cb8cdfcb224b0ea4f62c0bd72dde60ba2ab797a99e5fe15fa9d8f00c"
+  },
+  {
+    "id": "436527",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-045.jpg",
+    "source_px": [
+      2985,
+      4000
+    ],
+    "file": "436527-hd.jpg",
+    "sha256": "cc5d568752a390f16ba6ac1c922827e87d298a1defa6573740a99e02b8ee1cf8"
+  },
+  {
+    "id": "cm136510",
+    "digital": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
+    "source_px": [
+      3400,
+      1581
+    ],
+    "file": "cm136510-hd.jpg",
+    "sha256": "a43abfac21743591b3ac4f0a6045f54f05964fefa01697c8fe5fb91b55e2e292"
+  },
+  {
+    "id": "49143-DP-19449-006",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP-19449-006.jpg",
+    "source_px": [
+      4000,
+      1935
+    ],
+    "file": "49143-DP-19449-006.jpg",
+    "sha256": "4b0ec2bf04f2057049f3cac3ff312870820822e2c3190b98a4e9a0627ca83c54"
+  },
+  {
+    "id": "ng61244",
+    "digital": "https://api.nga.gov/iiif/0dde1c3c-6c08-431d-85e2-7288c2c93f26/full/!3600,3600/0/default.jpg",
+    "source_px": [
+      3600,
+      2733
+    ],
+    "file": "ng61244-hd.jpg",
+    "sha256": "37defef19c744efac429019c617d241dd09d0e3098bf41f8d6c94f6d71bef00b"
+  },
+  {
+    "id": "918293",
+    "digital": "https://images.metmuseum.org/CRDImages/dp/original/DP-46576-002.jpg",
+    "source_px": [
+      2624,
+      4000
+    ],
+    "file": "918293-hd.jpg",
+    "sha256": "780891cceb40ea5f81cd9ec3bfe65032ca70e53d163bdfb5f6af487bad71e046"
+  },
+  {
+    "id": "438015",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DT1945.jpg",
+    "source_px": [
+      3811,
+      3132
+    ],
+    "file": "438015-hd.jpg",
+    "sha256": "4d259d665c37762742b262a3a823f43ed50178c00558a35293c3fd7f09b8f33d"
+  },
+  {
+    "id": "ng46569",
+    "digital": "https://api.nga.gov/iiif/f8b6727d-6998-4f2a-9708-8694b9c69f54/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1991
+    ],
+    "file": "ng46569-hd.jpg",
+    "sha256": "e3aeeddebdde890337409d5012e555c4add5cc4db38c79b72f06fd3200a5b5ee"
+  },
+  {
+    "id": "get95",
+    "digital": "https://media.getty.edu/iiif/image/c7a070ce-bae3-4424-8ad3-55e3dea5e1ff/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1672
+    ],
+    "file": "get95-hd.jpg",
+    "sha256": "47debdae85fb164be8a5e757b6c49337edb7226d10a957d6d6998f00904f64a9"
+  },
+  {
+    "id": "11145",
+    "digital": "https://images.metmuseum.org/CRDImages/ad/original/DP102298.jpg",
+    "source_px": [
+      2509,
+      1590
+    ],
+    "file": "11145-hd.jpg",
+    "sha256": "6f5cf8fd783c0312823e0b3d42af04228a6355c61c5209a99caa71401ae30b0b"
+  },
+  {
+    "id": "436530",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DT1494.jpg",
+    "source_px": [
+      3811,
+      3130
+    ],
+    "file": "436530-hd.jpg",
+    "sha256": "605609e76ce0ce1dace376293c478ea2d8cc6f3a93c8b7159ec4c18752dde24c"
+  },
+  {
+    "id": "ng53123",
+    "digital": "https://api.nga.gov/iiif/2142234c-6ff3-43c7-a026-91c90a0bb86c/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      2181
+    ],
+    "file": "ng53123-hd.jpg",
+    "sha256": "8586d46fdab91a2808506896938b202e5675e2ac7b93dff6e962240ff84c6b5b"
+  },
+  {
+    "id": "41154",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DT6291.jpg",
+    "source_px": [
+      2492,
+      4000
+    ],
+    "file": "41154-hd.jpg",
+    "sha256": "0bf8816fddda9ab3f7bbe6d4d7683c2119eb9bffe9651bbef0fadb263c36b714"
+  },
+  {
+    "id": "437980",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP130999.jpg",
+    "source_px": [
+      1476,
+      1861
+    ],
+    "file": "437980-hd.jpg",
+    "sha256": "22b6968218ed40226d4b8ac5c0a9049985d0b5f4fd5d2d12358b89898fac6607"
+  },
+  {
+    "id": "10497",
+    "digital": "https://images.metmuseum.org/CRDImages/ad/original/DP-12550-001.jpg",
+    "source_px": [
+      4000,
+      2733
+    ],
+    "file": "10497-hd.jpg",
+    "sha256": "40c454b6cf712c6ef70cca067fbe551c069d4b9130d06716db05452d16d515c4"
+  },
+  {
+    "id": "20639",
+    "digital": "https://images.metmuseum.org/CRDImages/ad/original/DP325433.jpg",
+    "source_px": [
+      3921,
+      2458
+    ],
+    "file": "20639-hd.jpg",
+    "sha256": "3a843c34ed6890a06ea30b7228c8afc704838820dfb34df0659f914d6ae2873d"
+  },
+  {
+    "id": "ng136014",
+    "digital": "https://api.nga.gov/iiif/caafa728-3985-436c-8bac-739ae4a06f65/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      1997
+    ],
+    "file": "ng136014-hd.jpg",
+    "sha256": "48d0d4c81bcf347ba3299e0b2bc318395071adca7626b4493997b2585ddb3672"
+  },
+  {
+    "id": "ng45986",
+    "digital": "https://api.nga.gov/iiif/5c394976-ec50-4c25-9c36-a39365a5fffe/full/!2600,2600/0/default.jpg",
+    "source_px": [
+      2600,
+      2082
+    ],
+    "file": "ng45986-hd.jpg",
+    "sha256": "76e58dcb32b313bf0d5e613cb7cf21e7d103e433293d4d0bd9d927d6aa170858"
+  },
+  {
+    "id": "437658",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
+    "source_px": [
+      1959,
+      1332
+    ],
+    "file": "437658-hd.jpg",
+    "sha256": "451b2653e54c23af9e5062bea0f38abd01345b936fcaedf8649878b6bbda03e3"
+  },
+  {
+    "id": "459117",
+    "digital": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
+    "source_px": [
+      4000,
+      2586
+    ],
+    "file": "459117-hd.jpg",
+    "sha256": "09217dd0a0e688c52f017a5796719cf23e3210bb896f3620c7a298d2e6d3a1a9"
+  },
+  {
+    "id": "cm125234",
+    "digital": "https://openaccess-cdn.clevelandart.org/1947.196/1947.196_print.jpg",
+    "source_px": [
+      3400,
+      2508
+    ],
+    "file": "cm125234-hd.jpg",
+    "sha256": "5b9b8d472c361fc38bc1ba84a296aa92acd913f77fd747439d7398608ec0385c"
+  },
+  {
+    "id": "45636",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP-19459-002.jpg",
+    "source_px": [
+      2207,
+      4000
+    ],
+    "file": "45636-hd.jpg",
+    "sha256": "753f7c15dd25faa9d8b2e20e7f82a50090242cf357ad56b088498e9d2382540a"
+  },
+  {
+    "id": "436534",
+    "digital": "https://images.metmuseum.org/CRDImages/ep/original/DP346475.jpg",
+    "source_px": [
+      3167,
+      4000
+    ],
+    "file": "436534-hd.jpg",
+    "sha256": "4680a3bd8eed94d21200f9d7d6410865873fac387dba5b6cd65bee75a1fe59a4"
+  },
+  {
+    "id": "670922",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP-12232-080.jpg",
+    "source_px": [
+      4000,
+      3002
+    ],
+    "file": "670922-hd.jpg",
+    "sha256": "6835f9a6c653193d7e02439443376b7ed120bc9830ff2da4356df62eb73afb66"
+  },
+  {
+    "id": "10481",
+    "digital": "https://images.metmuseum.org/CRDImages/ad/original/DT78.jpg",
+    "source_px": [
+      3811,
+      2099
+    ],
+    "file": "10481-hd.jpg",
+    "sha256": "e0be54abb9d69f4f924da4ab4e2ade23464cd134c0a0b534cd58c19187b63c81"
+  },
+  {
+    "id": "49175",
+    "digital": "https://images.metmuseum.org/CRDImages/as/original/DP153893.jpg",
+    "source_px": [
+      3940,
+      1905
+    ],
+    "file": "49175-hd.jpg",
+    "sha256": "1aac7bf5fd2326899c4d02685a498030a7948f21ad573c395597724193f59348"
+  }
+]
